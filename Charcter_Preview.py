@@ -3,6 +3,8 @@ import random
 import os
 import time
 
+import utils.transport
+import utils.session
 # -----------------------------
 # Initialize Pygame
 # -----------------------------
